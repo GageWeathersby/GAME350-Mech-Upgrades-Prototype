@@ -788,50 +788,6 @@ MonoBehaviour:
   m_ShadowLayerMask: 1
   m_RenderingLayers: 1
   m_ShadowRenderingLayers: 1
---- !u!1 &601678007
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 601678009}
-  - component: {fileID: 601678008}
-  m_Layer: 0
-  m_Name: DestroyThisObject
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &601678008
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 601678007}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c26289f3ca762b143b47a3e9d15ed30f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DestroyThisObject
---- !u!4 &601678009
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 601678007}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 867.2353, y: 267.1151, z: -1195.3578}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &764684952
 GameObject:
   m_ObjectHideFlags: 0
@@ -1495,35 +1451,35 @@ MonoBehaviour:
     buttonColor: {r: 0, g: 0, b: 0, a: 0}
     buttonSprite: {fileID: 0}
     isInteractable: 1
-  - buttonName: L Hand Weapon
-    buttonHealth: 2
-    buttonDamage: 0
-    buttonArmor: 2
-    buttonSpeed: 1
+  - buttonName: Machine Gun
+    buttonHealth: 0
+    buttonDamage: 4
+    buttonArmor: 0
+    buttonSpeed: 2
     buttonColor: {r: 0, g: 0, b: 0, a: 0}
     buttonSprite: {fileID: 0}
     isInteractable: 1
-  - buttonName: R Hand Weapon
-    buttonHealth: 2
-    buttonDamage: 0
-    buttonArmor: 2
-    buttonSpeed: 1
+  - buttonName: Machine Gun
+    buttonHealth: 0
+    buttonDamage: 4
+    buttonArmor: 0
+    buttonSpeed: 2
     buttonColor: {r: 0, g: 0, b: 0, a: 0}
     buttonSprite: {fileID: 0}
     isInteractable: 1
-  - buttonName: L Back Weapon
-    buttonHealth: 2
-    buttonDamage: 0
-    buttonArmor: 2
-    buttonSpeed: 1
+  - buttonName: ' Shielded Chain Gun'
+    buttonHealth: 0
+    buttonDamage: 5
+    buttonArmor: 4
+    buttonSpeed: -1
     buttonColor: {r: 0, g: 0, b: 0, a: 0}
     buttonSprite: {fileID: 0}
     isInteractable: 1
-  - buttonName: R Back Weapon
-    buttonHealth: 2
-    buttonDamage: 0
+  - buttonName: Laser Cannon
+    buttonHealth: 0
+    buttonDamage: 8
     buttonArmor: 2
-    buttonSpeed: 1
+    buttonSpeed: -2
     buttonColor: {r: 0, g: 0, b: 0, a: 0}
     buttonSprite: {fileID: 0}
     isInteractable: 1
@@ -1953,34 +1909,34 @@ MonoBehaviour:
     buttonColor: {r: 0, g: 0, b: 0, a: 0}
     buttonSprite: {fileID: 0}
     isInteractable: 1
-  - buttonName: Test L hand Weapon
+  - buttonName: Submachine Gun
     buttonHealth: 0
-    buttonDamage: 0
+    buttonDamage: 3
     buttonArmor: 0
+    buttonSpeed: 3
+    buttonColor: {r: 0, g: 0, b: 0, a: 0}
+    buttonSprite: {fileID: 0}
+    isInteractable: 1
+  - buttonName: Shotgun
+    buttonHealth: 0
+    buttonDamage: 5
+    buttonArmor: 0
+    buttonSpeed: 1
+    buttonColor: {r: 0, g: 0, b: 0, a: 0}
+    buttonSprite: {fileID: 0}
+    isInteractable: 1
+  - buttonName: Missile Pod
+    buttonHealth: 0
+    buttonDamage: 6
+    buttonArmor: 2
     buttonSpeed: 0
     buttonColor: {r: 0, g: 0, b: 0, a: 0}
     buttonSprite: {fileID: 0}
     isInteractable: 1
-  - buttonName: Test R hand Weapon
+  - buttonName: Missile Pod
     buttonHealth: 0
-    buttonDamage: 0
-    buttonArmor: 0
-    buttonSpeed: 0
-    buttonColor: {r: 0, g: 0, b: 0, a: 0}
-    buttonSprite: {fileID: 0}
-    isInteractable: 1
-  - buttonName: Test L back Weapon
-    buttonHealth: 0
-    buttonDamage: 0
-    buttonArmor: 0
-    buttonSpeed: 0
-    buttonColor: {r: 0, g: 0, b: 0, a: 0}
-    buttonSprite: {fileID: 0}
-    isInteractable: 1
-  - buttonName: Test R back Weapon
-    buttonHealth: 0
-    buttonDamage: 0
-    buttonArmor: 0
+    buttonDamage: 6
+    buttonArmor: 2
     buttonSpeed: 0
     buttonColor: {r: 0, g: 0, b: 0, a: 0}
     buttonSprite: {fileID: 0}
@@ -2303,35 +2259,35 @@ MonoBehaviour:
     buttonColor: {r: 0, g: 0, b: 0, a: 0}
     buttonSprite: {fileID: 0}
     isInteractable: 1
-  - buttonName: L Hand Weapon
-    buttonHealth: 2
-    buttonDamage: 2
-    buttonArmor: 1
+  - buttonName: Shielded Grenade Launcher
+    buttonHealth: 0
+    buttonDamage: 6
+    buttonArmor: 2
+    buttonSpeed: -2
+    buttonColor: {r: 0, g: 0, b: 0, a: 0}
+    buttonSprite: {fileID: 0}
+    isInteractable: 1
+  - buttonName: Sniper Rifle
+    buttonHealth: 0
+    buttonDamage: 6
+    buttonArmor: 0
     buttonSpeed: 0
     buttonColor: {r: 0, g: 0, b: 0, a: 0}
     buttonSprite: {fileID: 0}
     isInteractable: 1
-  - buttonName: R Hand Weapon
+  - buttonName: Ballistic Shield
     buttonHealth: 2
-    buttonDamage: 2
-    buttonArmor: 1
-    buttonSpeed: 0
+    buttonDamage: 0
+    buttonArmor: 8
+    buttonSpeed: -2
     buttonColor: {r: 0, g: 0, b: 0, a: 0}
     buttonSprite: {fileID: 0}
     isInteractable: 1
-  - buttonName: L Back Weapon
-    buttonHealth: 2
-    buttonDamage: 2
-    buttonArmor: 1
-    buttonSpeed: 0
-    buttonColor: {r: 0, g: 0, b: 0, a: 0}
-    buttonSprite: {fileID: 0}
-    isInteractable: 1
-  - buttonName: R Back Weapon
-    buttonHealth: 2
-    buttonDamage: 2
-    buttonArmor: 1
-    buttonSpeed: 0
+  - buttonName: Energy Shield
+    buttonHealth: 3
+    buttonDamage: 0
+    buttonArmor: 6
+    buttonSpeed: -1
     buttonColor: {r: 0, g: 0, b: 0, a: 0}
     buttonSprite: {fileID: 0}
     isInteractable: 1
@@ -3241,4 +3197,3 @@ SceneRoots:
   - {fileID: 1197794936}
   - {fileID: 317217108}
   - {fileID: 162779914}
-  - {fileID: 601678009}
